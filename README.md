@@ -13,13 +13,13 @@ This analysis distinguishes established events from interpretations and speculat
 | <img src="portraits/Hollowist.png" width="220" alt="Hollowist"> | **Hollowist** | Independent mystic associated with natural Indigo, suppressed memory and supernatural power. |
 | <img src="portraits/Marin.png" width="220" alt="Marin"> | **Marin** | Faithful warden turned dissident. |
 | <img src="portraits/Tarnus.png" width="220" alt="Tarnus"> | **Tarnus** | Trusted subordinate involved in the Indigo crisis. |
-| — | **Vexel** | Technical operator of ceremonial and containment apparatus. |
+| <img src="portraits/Vexel.png" width="220" alt="Vexel"> | **Vexel** | Technical operator of ceremonial and containment apparatus. |
 | <img src="portraits/Zyra.png" width="220" alt="Zyra"> | **Zyra and Kyron** | Both are acknowledged for their work on the cathedral in Skye Mall. Portrait depicts Zyra only; Kyron is mentioned but not shown. |
 | — | **Foldrin** | Inhabitants and adherents of The Fold. |
 | <img src="portraits/Ghoulith.png" width="220" alt="Ghoulith"> | **Ghoulith** | Being capable of removing the traveler's star seed. |
 | <img src="portraits/Traveler.png" width="220" alt="The Traveler"> | **The Traveler** | Wanderer, seeker and potential anomaly. He relinquishes his star seed to return home to Meadowrun, choosing home over continued ascension. His origins and the giver of his blessing remain unknown. See sections 12 and 13 for further analysis. |
 
-This is a functional hierarchy, not a confirmed ranking of supernatural power. Portraits are still pending for the Great Luminary and Vexel. Kyron is mentioned but not shown.
+This is a functional hierarchy, not a confirmed ranking of supernatural power. A portrait is still pending for the Great Luminary. Kyron is mentioned but not shown.
 
 ### The Traveler
 
