@@ -10,12 +10,13 @@ This analysis distinguishes established events from interpretations and speculat
 |---|---|---|
 | — | **Great Luminary** | Foundational spiritual authority associated with Genesis. |
 | <img src="portraits/Grand%20Votive.png" width="220" alt="Grand Votive"> | **Grand Votive** | Religious and administrative leader who assigns purpose and enforces orthodoxy. |
+| <img src="portraits/Uncle.png" width="220" alt="Grand Votive’s Uncle"> | **Grand Votive’s Uncle** | Relative and apparent associate of the Grand Votive, implicated by the Hollowist in their longstanding exploitation. Viewer observations indicate that the Grand Votive encounters him in the plane to which he is banished. His own circumstances of arrival remain unknown. |
 | <img src="portraits/Hollowist.png" width="220" alt="Hollowist"> | **Hollowist** | Independent mystic associated with natural Indigo, suppressed memory and supernatural power. |
 | <img src="portraits/Marin.png" width="220" alt="Marin"> | **Marin** | Faithful warden turned dissident. |
 | <img src="portraits/Tarnus.png" width="220" alt="Tarnus"> | **Tarnus** | Trusted subordinate involved in the Indigo crisis. |
 | <img src="portraits/Vexel.png" width="220" alt="Vexel"> | **Vexel** | Technical operator of ceremonial and containment apparatus. |
 | <img src="portraits/Zyra.png" width="220" alt="Zyra"> | **Zyra and Kyron** | Both are acknowledged for their work on the cathedral in Skye Mall. Portrait depicts Zyra only; Kyron is mentioned but not shown. |
-| — | **Foldrin** | Inhabitants and adherents of The Fold. |
+| <img src="portraits/Folderin.png" width="220" alt="Folderin performing a ritual"> | **Foldrin** | Inhabitants and adherents of The Fold. The image depicts a group performing a ritual. |
 | <img src="portraits/Ghoulith.png" width="220" alt="Ghoulith"> | **Ghoulith** | Being capable of removing the traveler's star seed. |
 | <img src="portraits/Traveler.png" width="220" alt="The Traveler"> | **The Traveler** | Wanderer, seeker and potential anomaly. He relinquishes his star seed to return home to Meadowrun, choosing home over continued ascension. His origins and the giver of his blessing remain unknown. See sections 12 and 13 for further analysis. |
 
@@ -91,7 +92,9 @@ Marin represents a conflict between personal recollection and institutional loya
 
 ## 9. The overthrow of the Grand Votive
 
-In ELUMENATE, the Grand Votive displays the punished mutineers and reveals an apparent covenant with the Hollowist. The Hollowist repudiates the arrangement and removes the Grand Votive in a supernatural confrontation. His ultimate destination and fate are unknown.
+In ELUMENATE, the Grand Votive displays the punished mutineers and reveals an apparent covenant with the Hollowist. The Hollowist repudiates the arrangement and removes the Grand Votive in a supernatural confrontation. Viewer observations indicate that the Grand Votive encounters his uncle in the plane to which he is banished. The Hollowist implicates both relatives in longstanding exploitation, suggesting a shared history. The plane's identity and the uncle's circumstances of arrival remain unresolved.
+
+**Hypothesis:** The uncle may have been exiled previously. Whether the Hollowist, the Great Luminary, another authority, or some other event was responsible is unknown. His presence there alone does not establish that he was banished.
 
 The Hollowist then refuses to free the mutineers. He has overthrown the leader without necessarily dismantling the system that imprisoned them.
 
@@ -170,7 +173,7 @@ These are interpretive comparisons, not claims of direct influence.
 - What occurred during the Strayth?
 - What was the original condition of the Driftlists?
 - Is the Great Luminary still active?
-- What happened to the Grand Votive?
+- What is the plane to which the Grand Votive was banished, and why was his uncle already there? Was the uncle previously exiled, and if so, by whom?
 - Does natural Indigo always restore memory?
 - Does Meadowrun create new beings or merely restore existing ones?
 - Can the traveler retain his identity and memories after returning?
