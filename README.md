@@ -20,7 +20,7 @@ Beneath its colorful, otherworldly landscapes and peculiar sense of humor lies a
 
 | Portrait | Figure | Apparent role |
 |---|---|---|
-| <img src="portraits/Uncle.png" width="220" alt="Great Luminary"> | **Great Luminary (Grand Votive’s Uncle)** | Foundational spiritual authority associated with Genesis and uncle of the Grand Votive, as identified through viewer observations. The Hollowist implicates both relatives in longstanding exploitation. The Grand Votive encounters him in the plane to which he is banished. |
+| <img src="portraits/Uncle.png" width="220" alt="Great Luminary"> | **Great Luminary (Grand Votive’s Uncle)** | Foundational spiritual authority associated with Genesis and uncle of the Grand Votive, as identified through viewer observations. |
 | <img src="portraits/Grand%20Votive.png" width="220" alt="Grand Votive"> | **Grand Votive** | Religious and administrative leader who assigns purpose and enforces orthodoxy. |
 | <img src="portraits/Hollowist.png" width="220" alt="Hollowist"> | **Hollowist** | Independent mystic associated with natural Indigo, suppressed memory and supernatural power. |
 | <img src="portraits/Marin.png" width="220" alt="Marin"> | **Marin** | Faithful warden turned dissident. |
