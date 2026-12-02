@@ -15,11 +15,11 @@ This analysis distinguishes established events from interpretations and speculat
 | <img src="portraits/Tarnus.png" width="220" alt="Tarnus"> | **Tarnus** | Trusted subordinate involved in the Indigo crisis. |
 | <img src="portraits/Vexel.png" width="220" alt="Vexel"> | **Vexel** | Technical operator of ceremonial and containment apparatus. |
 | <img src="portraits/Zyra.png" width="220" alt="Zyra"> | **Zyra and Kyron** | Both are acknowledged for their work on the cathedral in Skye Mall. Portrait depicts Zyra only; Kyron is mentioned but not shown. |
-| <img src="portraits/Folderin.png" width="220" alt="Folderin performing a ritual"> | **Foldrin** | Inhabitants and adherents of The Fold. The image depicts a group performing a ritual. |
 | <img src="portraits/Ghoulith.png" width="220" alt="Ghoulith"> | **Ghoulith** | Being capable of removing the traveler's star seed. |
 | <img src="portraits/Traveler.png" width="220" alt="The Traveler"> | **The Traveler** | Wanderer, seeker and potential anomaly. He relinquishes his star seed to return home to Meadowrun, choosing home over continued ascension. His origins and the giver of his blessing remain unknown. See sections 12 and 13 for further analysis. |
+| <img src="portraits/Folderin.png" width="220" alt="Folderin performing a ritual"> | **Foldrin** | Inhabitants and adherents of The Fold. The image depicts a group performing a ritual. |
 
-This is a functional hierarchy, not a confirmed ranking of supernatural power. Kyron is mentioned but not shown.
+This is a functional hierarchy, not a confirmed ranking of supernatural power. The founding and governing authorities appear first, followed by the independent Hollowist, institutional officers and associates, independent figures, and finally the general population. The Ghoulith and Traveler have no established institutional rank. Kyron is mentioned but not shown.
 
 ### The Traveler
 
