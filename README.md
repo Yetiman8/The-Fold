@@ -8,6 +8,14 @@
 
 This analysis distinguishes established events from interpretations and speculative theories. Release order need not reflect internal chronology. Dialogue readings are based on the discussed transcripts and viewer observations, not an official script.
 
+## What is The Fold?
+
+*The Fold* is a surreal science-fiction film series by Glumlot, set in a dreamlike universe where strange beings inhabit celestial realms known as the Star Planes. Guided by ritual, sacred Indigo and the promise of transcendence, its inhabitants pursue a seemingly harmonious existence through continual transformation.
+
+Beneath its colorful, otherworldly landscapes and peculiar sense of humor lies a more unsettling exploration of memory, identity, faith and free will. Told through cryptic dialogue, atmospheric imagery and fragments of a larger story, the series invites viewers to piece together its mysteries for themselves. What does it truly mean to unfold, and what might be lost in the process?
+
+**Spoiler warning:** The analysis below explores the series in detail.
+
 ## 1. The hierarchy of The Fold
 
 | Portrait | Figure | Apparent role |
