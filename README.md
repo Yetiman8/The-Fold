@@ -6,19 +6,25 @@ This analysis distinguishes established events from interpretations and speculat
 
 ## 1. The hierarchy of The Fold
 
-| Figure | Apparent role |
-|---|---|
-| Great Luminary | Foundational spiritual authority associated with Genesis. |
-| Grand Votive | Religious and administrative leader who assigns purpose and enforces orthodoxy. |
-| Hollowist | Independent mystic associated with natural Indigo, suppressed memory and supernatural power. |
-| Marin | Faithful warden turned dissident. |
-| Tarnus | Trusted subordinate involved in the Indigo crisis. |
-| Vexel | Technical operator of ceremonial and containment apparatus. |
-| Zyra and Kyron | Followers involved in cathedral construction. |
-| Foldrin | Inhabitants and adherents of The Fold. |
-| Ghoulith | Being capable of removing the traveler's star seed. |
+| Portrait | Figure | Apparent role |
+|---|---|---|
+| — | **Great Luminary** | Foundational spiritual authority associated with Genesis. |
+| <img src="portraits/Grand%20Votive.png" width="220" alt="Grand Votive"> | **Grand Votive** | Religious and administrative leader who assigns purpose and enforces orthodoxy. |
+| <img src="portraits/Hollowist.png" width="220" alt="Hollowist"> | **Hollowist** | Independent mystic associated with natural Indigo, suppressed memory and supernatural power. |
+| <img src="portraits/Marin.png" width="220" alt="Marin"> | **Marin** | Faithful warden turned dissident. |
+| <img src="portraits/Tarnus.png" width="220" alt="Tarnus"> | **Tarnus** | Trusted subordinate involved in the Indigo crisis. |
+| — | **Vexel** | Technical operator of ceremonial and containment apparatus. |
+| <img src="portraits/Zyra.png" width="220" alt="Zyra"> | **Zyra** | Follower involved in cathedral construction. |
+| — | **Kyron** | Follower involved in cathedral construction. |
+| — | **Foldrin** | Inhabitants and adherents of The Fold. |
+| <img src="portraits/Ghoulith.png" width="220" alt="Ghoulith"> | **Ghoulith** | Being capable of removing the traveler's star seed. |
+| <img src="portraits/Traveler.png" width="220" alt="The Traveler"> | **The Traveler** | Wanderer, seeker and potential anomaly. He relinquishes his star seed to return home to Meadowrun, choosing home over continued ascension. His origins and the giver of his blessing remain unknown. See sections 12 and 13 for further analysis. |
 
-This is a functional hierarchy, not a confirmed ranking of supernatural power.
+This is a functional hierarchy, not a confirmed ranking of supernatural power. Portraits are still pending for the Great Luminary, Vexel and Kyron.
+
+### The Traveler
+
+The Traveler stands apart from the typical Foldrin through his apparent independence and desire to return home. In [The Everhalls](https://www.youtube.com/watch?v=vTfAm8KtAxA), he relinquishes the remnants of a blessing rather than continue wandering. His unusual origins and possible connection to the Hollowist are speculative, not established lore.
 
 ## 2. The Great Luminary and Genesis
 
