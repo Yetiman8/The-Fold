@@ -8,9 +8,8 @@ This analysis distinguishes established events from interpretations and speculat
 
 | Portrait | Figure | Apparent role |
 |---|---|---|
-| — | **Great Luminary** | Foundational spiritual authority associated with Genesis. |
+| <img src="portraits/Uncle.png" width="220" alt="Great Luminary"> | **Great Luminary (Grand Votive’s Uncle)** | Foundational spiritual authority associated with Genesis and uncle of the Grand Votive, as identified through viewer observations. The Hollowist implicates both relatives in longstanding exploitation. The Grand Votive encounters him in the plane to which he is banished. |
 | <img src="portraits/Grand%20Votive.png" width="220" alt="Grand Votive"> | **Grand Votive** | Religious and administrative leader who assigns purpose and enforces orthodoxy. |
-| <img src="portraits/Uncle.png" width="220" alt="Grand Votive’s Uncle"> | **Grand Votive’s Uncle** | Relative and apparent associate of the Grand Votive, implicated by the Hollowist in their longstanding exploitation. Viewer observations indicate that the Grand Votive encounters him in the plane to which he is banished. His own circumstances of arrival remain unknown. |
 | <img src="portraits/Hollowist.png" width="220" alt="Hollowist"> | **Hollowist** | Independent mystic associated with natural Indigo, suppressed memory and supernatural power. |
 | <img src="portraits/Marin.png" width="220" alt="Marin"> | **Marin** | Faithful warden turned dissident. |
 | <img src="portraits/Tarnus.png" width="220" alt="Tarnus"> | **Tarnus** | Trusted subordinate involved in the Indigo crisis. |
@@ -20,7 +19,7 @@ This analysis distinguishes established events from interpretations and speculat
 | <img src="portraits/Ghoulith.png" width="220" alt="Ghoulith"> | **Ghoulith** | Being capable of removing the traveler's star seed. |
 | <img src="portraits/Traveler.png" width="220" alt="The Traveler"> | **The Traveler** | Wanderer, seeker and potential anomaly. He relinquishes his star seed to return home to Meadowrun, choosing home over continued ascension. His origins and the giver of his blessing remain unknown. See sections 12 and 13 for further analysis. |
 
-This is a functional hierarchy, not a confirmed ranking of supernatural power. A portrait is still pending for the Great Luminary. Kyron is mentioned but not shown.
+This is a functional hierarchy, not a confirmed ranking of supernatural power. Kyron is mentioned but not shown.
 
 ### The Traveler
 
@@ -29,6 +28,8 @@ The Traveler stands apart from the typical Foldrin through his apparent independ
 ## 2. The Great Luminary and Genesis
 
 In [ELUMENATE](https://www.youtube.com/watch?v=5SzFRVVxVZs), the ceremonial account describes the Driftlists before the Star Planes took shape. The Great Luminary is credited with draining the well and ending an earlier condition of suffering and echo. The founding mythology presents transformation as salvation, but also associates the new condition with silence and separation from the past. Whether the Luminary rescued these beings, imposed a new order, or both remains unresolved.
+
+The Great Luminary has now been identified through viewer observations as the Grand Votive’s uncle. This connects the founding spiritual authority directly to the later religious leadership through a familial relationship. The Hollowist’s accusation against both relatives suggests that his grievance may reach back to the foundations of the established order. Whether their relationship involved a deliberate succession of power or a shared founding agenda remains speculative.
 
 ## 3. Folderism as a religious and social system
 
@@ -92,9 +93,9 @@ Marin represents a conflict between personal recollection and institutional loya
 
 ## 9. The overthrow of the Grand Votive
 
-In ELUMENATE, the Grand Votive displays the punished mutineers and reveals an apparent covenant with the Hollowist. The Hollowist repudiates the arrangement and removes the Grand Votive in a supernatural confrontation. Viewer observations indicate that the Grand Votive encounters his uncle in the plane to which he is banished. The Hollowist implicates both relatives in longstanding exploitation, suggesting a shared history. The plane's identity and the uncle's circumstances of arrival remain unresolved.
+In ELUMENATE, the Grand Votive displays the punished mutineers and reveals an apparent covenant with the Hollowist. The Hollowist repudiates the arrangement and removes the Grand Votive in a supernatural confrontation. Viewer observations indicate that the Grand Votive encounters his uncle, the Great Luminary, in the plane to which he is banished. The Hollowist implicates both relatives in longstanding exploitation, suggesting a shared history. The plane's identity and the uncle's circumstances of arrival remain unresolved.
 
-**Hypothesis:** The uncle may have been exiled previously. Whether the Hollowist, the Great Luminary, another authority, or some other event was responsible is unknown. His presence there alone does not establish that he was banished.
+**Hypothesis:** The Great Luminary may have been exiled previously. Whether the Hollowist, another authority, or some other event was responsible is unknown. His presence there alone does not establish that he was banished. The Hollowist may have deliberately reunited the two relatives, but his intention remains unconfirmed.
 
 The Hollowist then refuses to free the mutineers. He has overthrown the leader without necessarily dismantling the system that imprisoned them.
 
@@ -172,8 +173,8 @@ These are interpretive comparisons, not claims of direct influence.
 - What is the Hollowist's original role, and what does a molting measure?
 - What occurred during the Strayth?
 - What was the original condition of the Driftlists?
-- Is the Great Luminary still active?
-- What is the plane to which the Grand Votive was banished, and why was his uncle already there? Was the uncle previously exiled, and if so, by whom?
+- When and why did the Great Luminary leave the established order, and does he retain any authority?
+- What is the plane to which the Grand Votive was banished, and why was his uncle, the Great Luminary, already there? Was the Luminary previously exiled, and if so, by whom?
 - Does natural Indigo always restore memory?
 - Does Meadowrun create new beings or merely restore existing ones?
 - Can the traveler retain his identity and memories after returning?
