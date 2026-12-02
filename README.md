@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="backgrounds/banishment.png" alt="The Fold — banner" width="100%">
+</p>
+
 # The Fold — An Analysis of Glumlot's Universe
 
 *Unofficial, evolving fan analysis. Spoilers through episode 038, The Everhalls. December 2026.*
