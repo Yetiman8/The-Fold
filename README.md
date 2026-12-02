@@ -27,7 +27,7 @@ Beneath its colorful, otherworldly landscapes and peculiar sense of humor lies a
 | <img src="portraits/Tarnus.png" width="220" alt="Tarnus"> | **Tarnus** | Trusted subordinate involved in the Indigo crisis. |
 | <img src="portraits/Vexel.png" width="220" alt="Vexel"> | **Vexel** | Technical operator of ceremonial and containment apparatus. |
 | <img src="portraits/Zyra.png" width="220" alt="Zyra"> | **Zyra and Kyron** | Both are acknowledged for their work on the cathedral in Skye Mall. Portrait depicts Zyra only; Kyron is mentioned but not shown. |
-| <img src="portraits/Ghoulith.png" width="220" alt="Ghoulith"> | **Ghoulith** | Being capable of removing the traveler's star seed. |
+| <img src="portraits/Ghoulith.png" width="220" alt="Ghoulith"> | **Ghoulith** | A mysterious celestial entity associated with light, transformation and passage between realms. |
 | <img src="portraits/Traveler.png" width="220" alt="The Traveler"> | **The Traveler** | A weary wanderer and seeker whose journey spans the Star Planes. |
 | <img src="portraits/Folderin.png" width="220" alt="Folderin performing a ritual"> | **Foldrin** | Inhabitants and adherents of The Fold. The image depicts a group performing a ritual. |
 
